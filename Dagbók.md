@@ -1,1 +1,1 @@
-23.11 - Var loksins að fá githup til að virka í lappanum mínum, búin að svara öllum spurningunum og commita þeim öllum í Konni.txt og so ættla ég að reyna commita verkefninu mínu í dag.
+23.11 - Var loksins að fá githup til að virka í lappanum mínum, búin að svara öllum spurningunum og commita þeim öllum í Konni.txt og svo ættla ég að reyna commita aðal verkefninu mínu í dag.
