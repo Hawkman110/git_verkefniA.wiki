@@ -1,1 +1,1 @@
-Ég heiti Haukur og er einn í hópaverkefninu, ég er að búa til lítinn text based RPG 
+Ég heiti Haukur og er einn í hópaverkefninu, ég er að búa til lítinn text based RPG tölvuleik. Ég var í smá vandamálum með að láta githup virka, þannig ég byrjaði á leikinum áður enn githup var komið up. Þess vegna er ég búin að gera dáldið mikið í fyrsta commitinu.
