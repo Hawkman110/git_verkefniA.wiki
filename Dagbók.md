@@ -5,3 +5,5 @@
 28.11 - Ættla að reyina laga villuna sem að chrasar alltaf leikinum þegar maður berðst og svo ættla ég að reyina stækka heimin og adda nýum hlutum í hann.
 
 29.11 - Er ekki með mikin tíma í verkefnið í dag út af prófum þannig ég ættla bara að halda áfram að adda nýum hlutum og stöðum í leikin.
+
+30.11 - Ættla að reyna búa til vendor's fyrir leikin þannig að maður getur keypt og sellt hluti og svo mun ég líkar stækka heyminn aðeins meira.
