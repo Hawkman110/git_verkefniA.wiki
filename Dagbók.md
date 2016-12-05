@@ -9,3 +9,5 @@
 30.11 - Ættla að reyna búa til vendor's fyrir leikin þannig að maður getur keypt og sellt hluti og svo mun ég líkar stækka heyminn aðeins meira.
 
 2.12 - Í dag ættla ég að reyina fínpússa mikið af kóðanum svo það sé léttara að vinna með hann og svo ættla ég líka að reyna að klára vendor systemið.
+
+5.12 - Núna á ég að sýna verkefnið á morgun þannig í dag ættla ég að laga allar villur og setja verkefnið vel up fyrir kyninguna.
